@@ -2,7 +2,7 @@
 
 # Hi, I'm Meitul Rana 👋
 
-### Aspiring AI Engineer · Machine Learning · Deep Learning · NLP
+### Applied AI Engineer · Machine Learning · Deep Learning · NLP
 
 *I turn messy datasets into reliable, reproducible models that hold up outside of Jupyter notebooks.*
 
