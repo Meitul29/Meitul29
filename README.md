@@ -54,7 +54,7 @@ My contribution is clarity: I turn vague problem statements into measurable ML t
 `Scikit-Learn` `Optuna` `PyTorch` `TensorFlow` `Keras` `spaCy` `NLTK`
 
 **Deployment & Tools**
-`Model Deployment (FastAPI)` `REST APIs` `Git / Version Control` `Jupyter`
+`Model Deployment (FastAPI)` `Git / Version Control` `Jupyter`
 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
