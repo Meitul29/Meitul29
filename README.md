@@ -44,7 +44,7 @@ I care about what a system retrieves, how it is evaluated and whether I can expl
 **Core**
 
 - Python, SQL, Git, GitHub, Jupyter
-- FastAPI, REST APIs
+- FastAPI
 
 **AI / ML**
 
